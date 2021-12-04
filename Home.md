@@ -4,7 +4,7 @@ Other possible combinations include [[arcin (with Roxy firmware)|ArcinRoxy]] or 
 
 ## Configuration Options (Roxy)
 
-| Option | Version | Description |
+| Option | Board Version | Description |
 |:------:|:-------:|:------------|
 | Board Label | v1.1+ | Appends an additional string to the device name (max 11 characters).<br />Useful for differentiating multiple boards. |
 | Hide Serial Number | v1.1+ | Hides the serial number associated with the board. |
@@ -15,7 +15,7 @@ Other possible combinations include [[arcin (with Roxy firmware)|ArcinRoxy]] or 
 | Enable Analog Buttons | v1.1+ | Enables conversion of Analog inputs into Joystick buttons. This option is for games where the Joystick Axes are not supported. The Axes are not disabled. |
 | QE1 Sensitivity | v1.1+ | Changes ratio that is applied to QE1's rotation. Set this so one rotation of your encoder is as close to 1 full swing through the Axis as possible. |
 | QE2 Sensitivity | v1.1+ | Same as above for QE2. |
-| PS2 Mode| v1.1+ | Enables PS2 support through the SPI2 port. **This is not currently implemented.** |
+| PS2 Mode| v1.1+ | Enables PS2 support through the SPI2 port. |
 | RGB Interface | v1.1+ | Selects the method used to output to RGB lights. |
 | RGB Brightness | v1.1+ | Sets the brightness of the RGB lights. The max value is 255. |
 | Debounce Time | v1.1+ | Sets the debounce value, in milliseconds. This is a leading edge debounce, where after a state has changed, it cannot change again for the duration of the debounce. |
