@@ -12,9 +12,10 @@ Other possible combinations include [[arcin (with Roxy firmware)|Arcin Roxy]] or
 | Invert QE2 | v1.1+ | Inverts the direction of QE2. |
 | LED1 always on | v1.1 ONLY | Turns LED1 on. It remains off otherwise. |
 | Analog Input (Not QE) | v1.1+ | Switches the analog inputs to use the ADC, commonly used for "SDVX AC Knobs" or other potentiometers. |
-| Enable Analog Buttons | v1.1+ | Enables conversion of Analog inputs into Joystick buttons. This option is for games where the Joystick Axes are not supported. The Axes are not disabled. |
+| Enable Analog Buttons | v1.1+ | Enables conversion of Analog inputs into Joystick buttons. This option is for games where the Joystick Axes are not supported. Disable Axes by using the "Disable X/Y Axis" option. |
 | Invert Button Lights | v1.1+ | This is a global flag to invert all button lights. They can be individually controlled in "Button LED Mode" |
 | Enable Split QE1 | v1.1+ | This option lets you plug one photointerruptor into QE1 and one into QE2 and act as a single quadrature encoder. It is primarily meant to reduce wiring for IIDX controllers with discrete photointerruptors. |
+| Disable X/Y Axis | v1.1+ | This option disables the X/Y joystick outputs. |
 | QE1 Sensitivity | v1.1+ | Changes ratio that is applied to QE1's rotation. Set this so one rotation of your encoder is as close to 1 full swing through the Axis as possible, or to the PPR of your encoder if known. |
 | QE1 Reduction Ratio | v1.1+ | Reduces the number of pulses required to trigger. Recommended to use deadzone instead. |
 | QE1 Deadzone Angle | v1.1+ | The angle required to move the axis before it triggers. Entered in units of °/2. |
